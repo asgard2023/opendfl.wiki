@@ -41,7 +41,7 @@ Supports scanning annotations and attribute values of annotations in classes
  **The function query effect is as follows**  
 ![Controller interfaces](https://opendfl-1259373829.cos.ap-guangzhou.myqcloud.com/doc/imgs/controller_scan.png)
 
- **Support for checking recent data** 
+ **Support for checking recent data**   
 The system uses the zset of redis to store a record of the number of calls to each interface that has calls and the maximum execution time.  
 The system uses the local cache to record the number of calls, and synchronizes it to the zset of redis every 10 seconds through an asynchronous single thread
 ![Support query recent data](https://opendfl-1259373829.cos.ap-guangzhou.myqcloud.com/doc/imgs/controller_scan_timeType.png)

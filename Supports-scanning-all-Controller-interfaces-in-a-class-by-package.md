@@ -1,7 +1,7 @@
 ### Supports scanning all Controller interfaces in a class by package
 
  **Scan all Controller interfaces in a class by package name**   
-Support to find classes in jar package from springboot war  
+Support to find classes in jar file from springboot war  
 Supports scanning annotations and attribute values of annotations in classes
 ```
     /**

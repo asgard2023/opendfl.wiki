@@ -48,5 +48,5 @@ The system uses the local cache to record the number of calls, and synchronizes 
 
  **Core code**   
 See: the following code in the opendfl project:    
-[Scan controller interface class](https://github.com/asgard2023/opendfl/blob/master/opendfl-core/src/main/java/org/ccs/opendfl/core/utils/AnnotationControllerUtils.java)
-[Scan class support Annotation](https://github.com/asgard2023/opendfl/blob/master/opendfl-core/src/main/java/org/ccs/opendfl/core/utils/AnnotationClassUtils.java)
+[org.ccs.opendfl.core.utils.AnnotationControllerUtils.java](https://github.com/asgard2023/opendfl/blob/master/opendfl-core/src/main/java/org/ccs/opendfl/core/utils/AnnotationControllerUtils.java)   
+[org.ccs.opendfl.core.utils.AnnotationClassUtils.java](https://github.com/asgard2023/opendfl/blob/master/opendfl-core/src/main/java/org/ccs/opendfl/core/utils/AnnotationClassUtils.java)
